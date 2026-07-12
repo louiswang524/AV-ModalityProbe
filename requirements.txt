@@ -1,0 +1,11 @@
+numpy
+torch
+transformers
+av
+soundfile
+scikit-learn
+wav2clip
+
+# Optional baselines used by dedicated scripts:
+# languagebind
+# imagebind
